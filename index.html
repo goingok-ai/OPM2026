@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>未来の私を、今つくる。｜#謎の重力ステップ OPM2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #c09b60; /* 洗練されたゴールド */
+            --bg-light: #fdfdfd;
+            --text-dark: #333;
+            --text-light: #666;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: 'Noto Sans JP', sans-serif; background: var(--bg-light); color: var(--text-dark); line-height: 1.8; overflow-x: hidden; }
+        
+        /* Header */
+        header { background: var(--white); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-family: 'Zen Old Mincho', serif; font-weight: 700; font-size: 1.2rem; color: var(--primary-gold); letter-spacing: 2px; }
+        .entry-btn { background: var(--primary-gold); color: white; text-decoration: none; padding: 10px 25px; border-radius: 2px; font-weight: 700; font-size: 0.8rem; transition: 0.3s; }
+
+        /* Hero Section */
+        .hero { position: relative; height: 80vh; min-height: 500px; background: #eee url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=1600') center/cover no-repeat; display: flex; align-items: center; padding: 0 8%; }
+        .hero-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.3); }
+        .hero-text { position: relative; z-index: 1; max-width: 600px; }
+        .hero-text h1 { font-family: 'Zen Old Mincho', serif; font-size: 2.5rem; line-height: 1.5; color: #1a1a1a; margin: 0 0 25px 0; }
+        .hero-text span { display: block; font-size: 1rem; color: var(--primary-gold); font-weight: 700; margin-bottom: 10px; letter-spacing: 0.1em; }
+
+        /* Campaign Box */
+        .campaign-box { background: var(--white); border: 1px solid #eee; padding: 50px 30px; margin: -60px 8% 0 8%; position: relative; z-index: 10; text-align: center; box-shadow: 0 15px 40px rgba(0,0,0,0.04); }
+        .campaign-box h2 { font-family: 'Zen Old Mincho', serif; font-size: 1.6rem; margin-bottom: 20px; color: var(--primary-gold); }
+        .campaign-box p { font-size: 0.95rem; color: var(--text-light); max-width: 700px; margin: 0 auto; }
+
+        /* Section Header */
+        .section { padding: 80px 8%; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-family: 'Zen Old Mincho', serif; font-size: 2rem; color: var(--text-dark); margin-bottom: 10px; }
+        .section-header p { font-size: 0.9rem; color: var(--primary-gold); font-weight: 700; }
+
+        /* Info Grid */
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .card { background: var(--white); padding: 40px 25px; border: 1px solid #f0f0f0; text-align: center; }
+        .card h3 { font-size: 1.1rem; color: var(--primary-gold); margin-bottom: 20px; font-family: 'Zen Old Mincho', serif; }
+        .card p { font-size: 0.85rem; color: var(--text-light); text-align: left; }
+
+        /* Diagnosis Box */
+        .diag-container { background: #f9f6f2; padding: 80px 8%; text-align: center; }
+        .diag-box { background: #fff; padding: 60px 40px; border-radius: 8px; max-width: 700px; margin: 0 auto; box-shadow: 0 5px 20px rgba(0,0,0,0.02); }
+        .check-item { text-align: left; border-bottom: 1px dotted #ccc; padding: 15px 0; font-size: 0.95rem; display: flex; align-items: center; }
+        .check-item::before { content: '□'; margin-right: 15px; color: var(--primary-gold); font-weight: bold; }
+
+        /* Footer */
+        footer { background: #333; color: #fff; padding: 60px 8%; text-align: center; font-size: 0.8rem; }
+        .footer-logo { font-family: 'Zen Old Mincho', serif; color: var(--primary-gold); font-size: 1.2rem; margin-bottom: 20px; display: block; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 1.8rem; }
+            .grid { grid-template-columns: 1fr; }
+            .campaign-box { margin: -40px 5% 0 5%; padding: 30px 20px; }
+            .section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">OPM 2026</div>
+    <a href="#" class="entry-btn">動画大会エントリー</a>
+</header>
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+        <span>BONE BEAUTY INVESTMENT</span>
+        <h1>40年後の美しさのために、<br>今できる先行投資。</h1>
+        <p>「細い＝綺麗」の定義が変わる。医療従事者が本気で教える、内側からしなやかに輝くための秘密。</p>
+    </div>
+</section>
+
+<div class="campaign-box">
+    <h2>#謎の重力ステップ チャレンジ</h2>
+    <p>SNSで話題のこのステップ。実は骨の健康を維持し、将来の「凛とした姿勢」を保つための医学的アプローチです。学会長をはじめ、全国のFLSチームが動画を公開中。</p>
+</div>
+
+<section class="section">
+    <div class="section-header">
+        <h2>Beautiful 3 Action</h2>
+        <p>医学的エビデンスに基づいた、美しさを支える3つの動作</p>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <h3>Impact：踵上げ</h3>
+            <p>骨に程よい衝撃を与えることで、骨を作る細胞を活性化。内側から強い土台をつくります。</p>
+        </div>
+        <div class="card">
+            <h3>Load：ジャンプ</h3>
+            <p>重力負荷をかけることで、効率的に骨密度へ投資。将来の「背すじの曲がり」を未然に防ぎます。</p>
+        </div>
+        <div class="card">
+            <h3>Axis：体幹維持</h3>
+            <p>ピラティスを応用した軸の意識。骨を支える筋肉を整え、一生モノの姿勢美を手に入れます。</p>
+        </div>
+    </div>
+</section>
+
+<section class="diag-container">
+    <div class="diag-box">
+        <span style="color:var(--primary-gold); font-weight:700; font-size: 0.8rem; letter-spacing: 0.2em;">10 SECONDS AUDIT</span>
+        <h2 style="font-family:'Zen Old Mincho', serif; font-size:1.8rem; margin: 10px 0 30px 0;">しなやか将来予測</h2>
+        <div class="check-item">BMIが18.5未満（モデル体型を目指している）</div>
+        <div class="check-item">1日15分以上、太陽の光を浴びることが少ない</div>
+        <div class="check-item">「痩せているね」と言われるのが一番嬉しい</div>
+        <div class="check-item">将来、背中が丸くなることに不安がある</div>
+        <a href="#" class="entry-btn" style="margin-top:40px; padding:15px 50px; font-size:1rem; display: inline-block;">診断結果を見る</a>
+    </div>
+</section>
+
+<footer>
+    <span class="footer-logo">OPM 2026 PREVENT</span>
+    <p>Presented by 日本骨粗鬆症学会（OPM2026 実行委員会）</p>
+    <p style="opacity: 0.5;">© 2026 OPM All rights reserved.</p>
+</footer>
+
+</body>
+</html>
